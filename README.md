@@ -66,9 +66,12 @@ GenZDocs-AI/
 pip install -r requirements.txt
 ```
 
-### 3. Start the Application
+### 3. Start the Backend Server (Run in Terminal)
+Run this command in your terminal inside the `GenZDocs-AI` folder (not a clickable link—keep this terminal open while using the app):
 ```bash
-uvicorn backend.main:app --reload --port 8000
+python3 -m uvicorn backend.main:app --reload --port 8000
 ```
-Open **`http://127.0.0.1:8000`** in **Chrome**, **Edge**, or **Safari**!
-*(Interactive API docs: `http://127.0.0.1:8000/docs`. No paid/external API keys are required.)*
+
+### 4. Open the Web App in Your Browser
+Once the terminal prints `Application startup complete`, open **`http://127.0.0.1:8000`** in **Chrome**, **Edge**, or **Safari**!
+*(Interactive Swagger API docs: `http://127.0.0.1:8000/docs`. No paid/external API keys are required.)*
